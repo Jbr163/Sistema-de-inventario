@@ -1,0 +1,243 @@
+.dashboard {
+  padding: 0;
+}
+
+.pagina-titulo {
+  font-size: 24px;
+  color: #c0392b;
+  margin: 0 0 24px;
+  font-weight: 600;
+}
+
+.tarjetas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.tarjeta {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.tarjeta-icono {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  color: white;
+  flex-shrink: 0;
+}
+
+.tarjeta-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.tarjeta-cantidad {
+  font-size: 24px;
+  font-weight: 700;
+  color: #c0392b;
+}
+
+.tarjeta-titulo {
+  font-size: 13px;
+  color: #666;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.dashboard-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.dashboard-card h3 {
+  font-size: 16px;
+  color: #333;
+  margin: 0 0 20px;
+  font-weight: 600;
+}
+
+.grafico-barras {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 24px;
+  height: 240px;
+  padding: 0 16px;
+}
+
+.barra-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+}
+
+.barra-valor {
+  font-size: 12px;
+  color: #666;
+  font-weight: 600;
+}
+
+.barra {
+  width: 100%;
+  max-width: 48px;
+  background: #e74c3c;
+  border-radius: 6px 6px 0 0;
+  transition: height 0.3s;
+  min-height: 4px;
+}
+
+.barra-label {
+  font-size: 11px;
+  color: #666;
+  text-align: center;
+  font-weight: 500;
+}
+
+.grafico-circular {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.estado-item {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.estado-barra {
+  flex: 1;
+  height: 20px;
+  background: #f0f0f0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.estado-barra-llenado {
+  height: 100%;
+  border-radius: 10px;
+  transition: width 0.3s;
+}
+
+.estado-info {
+  display: flex;
+  gap: 12px;
+  min-width: 140px;
+  justify-content: flex-end;
+}
+
+.estado-nombre {
+  font-size: 13px;
+  color: #555;
+  font-weight: 500;
+}
+
+.estado-cantidad {
+  font-size: 13px;
+  color: #888;
+}
+
+.tabla-contenedor {
+  overflow-x: auto;
+}
+
+.tabla {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.tabla th {
+  background: #f8f9fa;
+  padding: 12px 16px;
+  text-align: left;
+  font-weight: 600;
+  color: #555;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.tabla td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #f0f0f0;
+  color: #333;
+}
+
+.tabla tr:hover {
+  background: #f8f9fa;
+}
+
+.estado-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.estado-badge.operativo {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.estado-badge.en_reparacion {
+  background: #fff3e0;
+  color: #e65100;
+}
+
+.estado-badge.dañado {
+  background: #fce4ec;
+  color: #c62828;
+}
+
+.estado-badge.en_almacen {
+  background: #e3f2fd;
+  color: #1565c0;
+}
+
+.estado-badge.en_uso {
+  background: #fff8e1;
+  color: #f57f17;
+}
+
+.estado-badge.prestado {
+  background: #e8eaf6;
+  color: #283593;
+}
+
+.cargando {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  color: #666;
+  font-size: 16px;
+}
+
+@media (max-width: 768px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}

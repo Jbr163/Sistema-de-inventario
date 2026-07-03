@@ -1,0 +1,46 @@
+.radio-group {
+  display: flex;
+  gap: 16px;
+  padding: 8px 0;
+}
+
+.radio-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  color: #333;
+}
+
+.radio-label input[type="radio"] {
+  accent-color: #c0392b;
+}
+
+.mov-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.mov-badge.entrada {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.mov-badge.salida {
+  background: #fff3e0;
+  color: #e65100;
+}
+
+.mov-badge.prestamo {
+  background: #e3f2fd;
+  color: #1565c0;
+}
+
+.mov-badge.devolucion {
+  background: #f3e5f5;
+  color: #6a1b9a;
+}
